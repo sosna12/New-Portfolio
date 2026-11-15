@@ -73,7 +73,7 @@ export const skillGroups = [
 export const projects = [
   {
     title: 'Role-Based Authentication System',
-    image: `${import.meta.env.BASE_URL}images/project-authentication.svg`,
+    image: `${import.meta.env.BASE_URL}images/project-authentication.png`,
     problem: 'Needed a secure way to authenticate users and control access to application features based on their roles.',
     features: ['JWT-based authentication', 'Protected routes and API endpoints', 'Separate Admin, Manager, and User dashboards'],
     technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
@@ -82,7 +82,7 @@ export const projects = [
   },
   {
     title: 'Task Management System',
-    image: `${import.meta.env.BASE_URL}images/project-task-management.svg`,
+    image: `${import.meta.env.BASE_URL}images/project-task-management.png`,
     problem: 'Needed a central workspace to organize projects, track task ownership, and make team progress visible.',
     features: ['Interactive Kanban task board', 'Role-based team workflows', 'Project progress and deadline tracking'],
     technologies: ['MongoDB', 'Express.js', 'React', 'Node.js'],
