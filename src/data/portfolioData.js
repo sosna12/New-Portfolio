@@ -72,6 +72,24 @@ export const skillGroups = [
 
 export const projects = [
   {
+    title: 'Role-Based Authentication System',
+    image: `${import.meta.env.BASE_URL}images/project-authentication.svg`,
+    problem: 'Needed a secure way to authenticate users and control access to application features based on their roles.',
+    features: ['JWT-based authentication', 'Protected routes and API endpoints', 'Separate Admin, Manager, and User dashboards'],
+    technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
+    demo: 'https://role-basedauthentication.vercel.app/',
+    source: 'https://github.com/sosna12/RoleBasedAuthentication',
+  },
+  {
+    title: 'Task Management System',
+    image: `${import.meta.env.BASE_URL}images/project-task-management.svg`,
+    problem: 'Needed a central workspace to organize projects, track task ownership, and make team progress visible.',
+    features: ['Interactive Kanban task board', 'Role-based team workflows', 'Project progress and deadline tracking'],
+    technologies: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+    demo: 'https://taskmanagementsystem-ebon.vercel.app/',
+    source: 'https://github.com/sosna12/TaskManagementSystem',
+  },
+  {
     title: 'Personal Developer Portfolio',
     image: `${import.meta.env.BASE_URL}images/project-portfolio.png`,
     problem: 'Needed a clean digital presence that clearly communicates my technical skills and project work to recruiters and potential clients.',
