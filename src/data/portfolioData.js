@@ -4,9 +4,10 @@ import {
   Database,
   FileCode2,
   Globe,
-  Layers3,
-  Palette,
   ServerCog,
+  Shield,
+  Settings,
+  CheckCircle2,
 } from 'lucide-react'
 
 export const personalInfo = {
@@ -28,47 +29,104 @@ export const navLinks = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Services', href: '#services' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ]
 
 export const socialLinks = {
   github: 'https://github.com/sosna12/',
-  linkedin: 'https://www.linkedin.com/in/sosna-adugna-69354a441/',
+  linkedin: 'https://linkedin.com/in/sosna-adugna',
   email: 'mailto:sosadu3@gmail.com',
+  instagram: 'https://instagram.com/sosnaadu',
 }
 
 export const skillGroups = [
   {
-    title: 'Programming Languages',
+    title: 'Frontend Development',
     icon: Code2,
-    items: ['C++', 'Java', 'Python', 'PHP', 'C#'],
+    items: [
+      { name: 'HTML', description: 'Semantic markup and structured web content.' },
+      { name: 'CSS', description: 'Styling and responsive layouts.' },
+      { name: 'JavaScript', description: 'Interactive client-side applications.' },
+      { name: 'React', description: 'Component-based UI development.' },
+      { name: 'Next.js 16', description: 'Server-side rendered React applications.' },
+      { name: 'TypeScript', description: 'Type-safe JavaScript development.' },
+      { name: 'Tailwind CSS', description: 'Utility-first CSS framework.' },
+      { name: 'shadcn/ui', description: 'Accessible UI component primitives.' },
+      { name: 'Lucide React', description: 'Clean, consistent iconography.' },
+      { name: 'Bootstrap', description: 'Responsive front-end component library.' },
+      { name: 'UI/UX fundamentals', description: 'User-centered design principles.' },
+      { name: 'Graphic design', description: 'Visual design and asset creation.' },
+    ],
   },
   {
-    title: 'Web Development',
-    icon: Globe,
-    items: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
+    title: 'Backend Development',
+    icon: ServerCog,
+    items: [
+      { name: 'Node.js 24', description: 'Server-side JavaScript runtime.' },
+      { name: 'NestJS', description: 'TypeScript backend framework.' },
+      { name: 'Python', description: 'General-purpose programming.' },
+      { name: 'Django', description: 'Python web framework.' },
+      { name: 'Flask', description: 'Lightweight Python web framework.' },
+      { name: 'Java Servlets', description: 'Java server-side components.' },
+      { name: 'JSP', description: 'JavaServer Pages for web apps.' },
+      { name: 'C++', description: 'Compiled systems programming.' },
+      { name: 'Java', description: 'Object-oriented programming.' },
+      { name: 'PHP', description: 'Server-side scripting language.' },
+      { name: 'C#', description: 'Managed code development.' },
+      { name: 'REST API', description: 'RESTful API design and development.' },
+      { name: 'Zod', description: 'TypeScript schema validation.' },
+      { name: 'Drizzle ORM', description: 'TypeScript ORM for databases.' },
+    ],
   },
   {
-    title: 'Frameworks & Technologies',
-    icon: Layers3,
-    items: ['Django', 'Flask', 'React', 'Java Servlets', 'JSP'],
-  },
-  {
-    title: 'Databases',
+    title: 'Database & Storage',
     icon: Database,
-    items: ['MySQL','PostgreSQL', 'SQLite', 'MongoDB'],
+    items: [
+      { name: 'MySQL', description: 'Relational database management.' },
+      { name: 'PostgreSQL', description: 'Advanced open-source database.' },
+      { name: 'SQLite', description: 'Embedded SQL database.' },
+      { name: 'MongoDB', description: 'Document-oriented database.' },
+      { name: 'Valkey', description: 'Key-value store and caching.' },
+      { name: 'SeaweedFS', description: 'Distributed object storage.' },
+    ],
   },
   {
-    title: 'Tools',
-    icon: FileCode2,
-    items: ['Git', 'GitHub', 'VS Code', 'Apache NetBeans'],
+    title: 'Authentication & Security',
+    icon: Shield,
+    items: [
+      { name: 'Keycloak 26', description: 'Identity and access management.' },
+      { name: 'Auth.js / NextAuth.js', description: 'Authentication for Next.js.' },
+      { name: 'JWT', description: 'JSON Web Token authentication.' },
+      { name: 'Role-Based Access Control', description: 'Permission-controlled features.' },
+      { name: 'Multi-tenant Architecture', description: 'Isolated tenant environments.' },
+    ],
   },
   {
-    title: 'Design',
-    icon: Palette,
-    items: ['UI/UX fundamentals', 'Graphic design'],
+    title: 'DevOps & Tools',
+    icon: Settings,
+    items: [
+      { name: 'Docker', description: 'Containerized application deployment.' },
+      { name: 'Docker Compose', description: 'Multi-container orchestration.' },
+      { name: 'pnpm', description: 'Fast, disk-efficient package manager.' },
+      { name: 'Turborepo', description: 'High-performance monorepo tooling.' },
+      { name: 'Git', description: 'Distributed version control.' },
+      { name: 'GitHub', description: 'Code hosting and collaboration.' },
+      { name: 'VS Code', description: 'Source code editor.' },
+      { name: 'Apache NetBeans', description: 'Integrated development environment.' },
+    ],
   },
-]
+  {
+    title: 'Testing & Project Management',
+    icon: CheckCircle2,
+    items: [
+      { name: 'Playwright', description: 'End-to-end testing framework.' },
+      { name: 'ESLint', description: 'JavaScript/TypeScript linting.' },
+      { name: 'Jira', description: 'Agile project and issue tracking.' },
+      { name: 'Scrum / Agile', description: 'Iterative development workflow.' },
+    ],
+  },
+];
 
 export const projects = [
   {
@@ -165,8 +223,10 @@ export const education = {
 
 
 export const contactDetails = {
-  phone: '+251 962 541 317',
+  phone: '+251962541317',
   email: 'sosadu3@gmail.com',
   location: 'Ethiopia',
   availability: 'Open to internships, collaborations, and freelance opportunities',
+  whatsapp: 'sosme1221',
+  telegram: '@ANsos1221',
 }
